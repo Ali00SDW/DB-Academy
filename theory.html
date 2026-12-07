@@ -1,0 +1,166 @@
+<!doctype html>
+
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DB Academy</title>
+    <link rel="stylesheet" href="theory.css" />
+    <link rel="stylesheet" href="fonts.css" />
+  </head>
+  <body>
+    <header>
+      <div class="site-container header-layout">
+        <a class="site-brand" href="main.html">
+          <img src="img/logo.png" alt="">
+          <strong>
+            <span lang="en">Database</span>
+            <em><span lang="en">Academy</span></em>
+          </strong>
+        </a>
+
+        <nav class="site-navigation">
+          <a class="navigation-link" href="main.html">الرئيسية</a>
+          <a class="navigation-link is-active" href="theory.html"
+            >الجانب النظري</a
+          >
+          <a class="navigation-link" href="practice.html">الجانب العملي</a>
+          <a class="navigation-link" href="quiz.html">الاختبارات</a>
+        </nav>
+
+        <form class="site-search">
+          <input type="search" placeholder="ابحث في الموقع..." />
+          <button type="submit">⌕</button>
+        </form>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-banner">
+        <div class="site-container">
+          <div class="page-breadcrumb">
+            <a href="main.html">الرئيسية</a> / الجانب النظري
+          </div>
+          <span class="page-eyebrow"
+            >✦ <span lang="en">DATABASE ACADEMY</span></span
+          >
+          <h1>الجانب النظري</h1>
+          <p>
+            تعرّف على المفاهيم الأساسية لقواعد البيانات والنموذج العلائقي و<span
+              lang="en"
+              >SQL</span
+            >
+            وتصميم قواعد البيانات.
+          </p>
+        </div>
+      </section>
+
+      <section class="site-container page-main-content">
+        <div class="content-section-heading">
+          <span></span>
+          <div>
+            <h2>المحتوى النظري</h2>
+            <p>المفاهيم الأساسية التي تحتاجها لفهم عالم قواعد البيانات</p>
+          </div>
+          <span></span>
+        </div>
+        <div class="lesson-grid">
+          <article class="lesson-card">
+            <div class="topic-number">01</div>
+            <h2>مقدمة في قواعد البيانات</h2>
+            <p>
+              قاعدة البيانات هي مجموعة منظّمة من البيانات المترابطة، تُخزَّن
+              بطريقة تسمح بإدارتها والبحث فيها وتحديثها بكفاءة.
+            </p>
+            <ul class="lesson-topics">
+              <li>مفهوم البيانات والمعلومات.</li>
+              <li>
+                أهمية نظم إدارة قواعد البيانات <span lang="en">DBMS</span>.
+              </li>
+              <li>الفرق بين الملفات التقليدية وقواعد البيانات.</li>
+              <li>أنواع قواعد البيانات واستخداماتها.</li>
+            </ul>
+            <div class="lesson-information">
+              <span class="lesson-tag">مفاهيم أساسية</span
+              ><span class="lesson-tag">15 دقيقة</span>
+            </div>
+          </article>
+          <article class="lesson-card">
+            <div class="topic-number">02</div>
+            <h2>النموذج العلائقي</h2>
+            <p>
+              يعتمد النموذج العلائقي على تنظيم البيانات ضمن جداول تتكون من صفوف
+              وأعمدة، وربط هذه الجداول باستخدام المفاتيح.
+            </p>
+            <ul class="lesson-topics">
+              <li>العلاقة والصفة والسجل.</li>
+              <li>المفتاح الأساسي <span lang="en">Primary Key</span>.</li>
+              <li>المفتاح الأجنبي <span lang="en">Foreign Key</span>.</li>
+              <li>أنواع العلاقات: واحد لواحد، واحد لمتعدد، ومتعدد لمتعدد.</li>
+            </ul>
+            <div class="lesson-information">
+              <span class="lesson-tag">الجداول والعلاقات</span
+              ><span class="lesson-tag">20 دقيقة</span>
+            </div>
+          </article>
+          <article class="lesson-card">
+            <div class="topic-number">03</div>
+            <h2>لغة <span lang="en">SQL</span></h2>
+            <p>
+              <span lang="en">SQL</span> هي اللغة القياسية للتعامل مع قواعد
+              البيانات العلائقية، وتُستخدم لإنشاء الجداول وإدخال البيانات
+              واسترجاعها وتعديلها.
+            </p>
+            <ul class="lesson-topics">
+              <li>أوامر تعريف البيانات <span lang="en">DDL</span>.</li>
+              <li>أوامر معالجة البيانات <span lang="en">DML</span>.</li>
+              <li>
+                الاستعلام <span lang="en">SELECT</span> وشروط
+                <span lang="en">WHERE</span>.
+              </li>
+              <li>الربط بين الجداول <span lang="en">JOIN</span>.</li>
+            </ul>
+            <div class="lesson-information">
+              <span class="lesson-tag">لغة الاستعلام</span
+              ><span class="lesson-tag">25 دقيقة</span>
+            </div>
+          </article>
+          <article class="lesson-card" id="design">
+            <div class="topic-number">04</div>
+            <h2>تصميم قواعد البيانات والتطبيع</h2>
+            <p>
+              يساعد التصميم الجيد على تقليل التكرار وتحسين اتساق البيانات، ويبدأ
+              بتحليل المتطلبات ثم بناء نموذج واضح للعلاقات.
+            </p>
+            <ul class="lesson-topics">
+              <li>مخططات الكيانات والعلاقات <span lang="en">ER</span>.</li>
+              <li>تحويل مخطط <span lang="en">ER</span> إلى جداول.</li>
+              <li>التبعيات الوظيفية.</li>
+              <li>
+                الأشكال الطبيعية 1<span lang="en">NF</span> و2<span lang="en"
+                  >NF</span
+                >
+                و3<span lang="en">NF</span>.
+              </li>
+            </ul>
+            <div class="lesson-information">
+              <span class="lesson-tag">تصميم احترافي</span
+              ><span class="lesson-tag">30 دقيقة</span>
+            </div>
+          </article>
+        </div>
+        <div class="info-callout">
+          <strong>مسار مقترح للتعلّم:</strong> ابدأ بالمقدمة، ثم افهم الجداول
+          والمفاتيح، وانتقل إلى <span lang="en">SQL</span>، وبعدها ادرس التصميم
+          والتطبيع. يمكنك تطبيق المفاهيم من صفحة
+          <a href="practice.html">الجانب العملي</a>.
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <div class="footer-content">
+        <span>منصة تعليمية جامعية</span>
+      </div>
+    </footer>
+  </body>
+</html>

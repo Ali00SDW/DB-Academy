@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DB Academy</title>
+
+    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="fonts.css" />
+  </head>
+  <body>
+    <header>
+      <div class="site-container header-layout">
+        <a class="site-brand" href="#">
+          <img src="img/logo.png" alt="">
+          <strong>
+            <span lang="en">Database</span>
+            <em><span lang="en">Academy</span></em>
+          </strong>
+        </a>
+
+        <nav class="site-navigation">
+          <a class="navigation-link is-active" href="main.html">الرئيسية</a>
+          <a class="navigation-link" href="theory.html">الجانب النظري</a>
+          <a class="navigation-link" href="practice.html">الجانب العملي</a>
+          <a class="navigation-link" href="quiz.html">الاختبارات</a>
+        </nav>
+
+        <form class="site-search">
+          <input type="search" placeholder="ابحث في الموقع..." />
+          <button type="submit">⌕</button>
+        </form>
+      </div>
+    </header>
+
+    <div>
+      <div class="site-container page-content1">
+        <div class="intro-text">
+          <span class="intro-label">✦ منصة تعليمية تفاعلية</span>
+          <h1>تعلّم قواعد البيانات</h1>
+          <h2 lang="en">Database Systems</h2>
+          <p>
+            منصة تعليمية شاملة لشرح مفاهيم قواعد البيانات، مع أمثلة عملية
+            وتمارين تفاعلية لمساعدتك على الفهم والتطبيق.
+          </p>
+          <div class="intro-buttons">
+            <a class="action-button explore-button" href="theory.html">
+              استكشاف الدروس
+              <span>▶</span>
+            </a>
+            <a class="action-button units-button" href="#courses">
+              استعراض الوحدات
+              <span>▤</span>
+            </a>
+          </div>
+        </div>
+        <!-- رسم توضيحي لقاعدة البيانات -->
+        <div class="hero-visual">
+          <div class="code-window">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <code
+              ><span><span lang="en">SELECT</span></span> *<br /><span
+                ><span lang="en">FROM</span></span
+              >
+              <span lang="en">students</span><br /><span
+                ><span lang="en">WHERE</span></span
+              >
+              <span lang="en">age &gt</span> 18;</code
+            >
+            <div class="mini-tables">
+              <div>
+                <span lang="en">id</span>;
+                <span lang="en">name</span>
+              </div>
+              <div><span lang="en">age</span>; <span lang="en">city</span></div>
+              <div><span lang="en">course</span></div>
+            </div>
+          </div>
+          <div class="database-art">
+            <div class="db-ring ring-one"></div>
+            <div class="db-ring ring-two"></div>
+            <div class="db-cylinder"><i></i><i></i><i></i><i></i></div>
+            <span class="db-spark spark-one">✦</span>
+            <span class="db-spark spark-two">✧</span>
+          </div>
+          <div class="hero-caption">
+            <span lang="en">DATA</span> <b>•</b>
+            <span lang="en">STRUCTURE</span> <b>•</b>
+            <span lang="en">KNOWLEDGE</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="learning-div site-container" id="courses">
+        <div class="courses-heading">
+          <span></span>
+          <div>
+            <h2>الوحدات التعليمية</h2>
+            <p>رحلة متكاملة من الأساسيات إلى التطبيقات المتقدمة</p>
+          </div>
+          <span></span>
+        </div>
+
+        <div class="courses-container">
+          <div class="course-item course-variant-blue" id="theory">
+            <div class="course-symbol">ℹ</div>
+            <div class="course-details">
+              <small>الوحدة الأولى</small>
+              <h3>مقدمة في قواعد البيانات</h3>
+              <ul>
+                <li>ما هي قواعد البيانات؟</li>
+                <li>أهمية قواعد البيانات</li>
+                <li>أنواع قواعد البيانات</li>
+              </ul>
+              <a href="theory.html" class="course-button"
+                >دخول الوحدة <b>←</b></a
+              >
+            </div>
+          </div>
+
+          <div class="course-item course-variant-gold">
+            <div class="course-symbol">▤</div>
+            <div class="course-details">
+              <small>الوحدة الثانية</small>
+              <h3>النموذج العلائقي</h3>
+              <ul>
+                <li>الجداول والعلاقات</li>
+                <li>المفاتيح والقيود</li>
+                <li>العلاقات بين الجداول</li>
+              </ul>
+              <a href="theory.html" class="course-button"
+                >دخول الوحدة <b>←</b></a
+              >
+            </div>
+          </div>
+
+          <div class="course-item course-variant-purple" id="practice">
+            <div class="course-symbol"><span lang="en">SQL</span></div>
+            <div class="course-details">
+              <small>الوحدة الثالثة</small>
+              <h3>لغة <span lang="en">SQL</span></h3>
+              <ul>
+                <li>أوامر <span lang="en">SQL</span> الأساسية</li>
+                <li>الاستعلامات المتقدمة</li>
+                <li>العمليات على البيانات</li>
+              </ul>
+              <a href="practice.html" class="course-button"
+                >دخول الوحدة <b>←</b></a
+              >
+            </div>
+          </div>
+
+          <div class="course-item course-variant-green">
+            <div class="course-symbol">⚙</div>
+            <div class="course-details">
+              <small>الوحدة الرابعة</small>
+              <h3>التصميم والتطبيع</h3>
+              <ul>
+                <li>مخططات <span lang="en">ER</span></li>
+                <li>التطبيع <span lang="en">Normalization</span></li>
+                <li>أشكال التطبيع</li>
+              </ul>
+              <a href="theory.html#design" class="course-button"
+                >دخول الوحدة <b>←</b></a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <div class="footer-content">
+        <span>منصة تعليمية جامعية</span>
+      </div>
+    </footer>
+  </body>
+</html>

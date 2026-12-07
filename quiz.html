@@ -1,0 +1,144 @@
+<!doctype html>
+
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DB Academy</title>
+    <link rel="stylesheet" href="quiz.css" />
+    <link rel="stylesheet" href="fonts.css" />
+  </head>
+  <body>
+    <header>
+      <div class="site-container header-layout">
+        <a class="site-brand" href="main.html">
+          <img src="img/logo.png" alt="">
+          <strong>
+            <span lang="en">Database</span>
+            <em><span lang="en">Academy</span></em>
+          </strong>
+        </a>
+
+        <nav class="site-navigation">
+          <a class="navigation-link" href="main.html">الرئيسية</a>
+          <a class="navigation-link" href="theory.html">الجانب النظري</a>
+          <a class="navigation-link" href="practice.html">الجانب العملي</a>
+          <a class="navigation-link is-active" href="quiz.html">الاختبارات</a>
+        </nav>
+
+        <form class="site-search">
+          <input type="search" placeholder="ابحث في الموقع..." />
+          <button type="submit">⌕</button>
+        </form>
+      </div>
+    </header>
+
+    <div>
+      <div class="page-banner">
+        <div class="site-container">
+          <div class="page-breadcrumb">
+            <a href="main.html">الرئيسية</a> / الاختبارات
+          </div>
+          <span class="page-eyebrow"
+            >✦ <span lang="en">DATABASE ACADEMY</span></span
+          >
+          <h1>الاختبارات</h1>
+          <p>
+            راجع معلوماتك من خلال مجموعة أسئلة تعليمية حول المفاهيم الأساسية في
+            قواعد البيانات.
+          </p>
+        </div>
+      </div>
+
+      <div class="site-container page-main-content">
+        <div class="content-section-heading">
+          <span></span>
+          <div>
+            <h2>اختبر فهمك</h2>
+            <p>أسئلة قصيرة لمراجعة المفاهيم الأساسية في قواعد البيانات</p>
+          </div>
+          <span></span>
+        </div>
+        <div class="info-callout quiz-instructions">
+          اختر إجابة واحدة لكل سؤال. هذه نسخة عرض تعليمية؛ التصحيح الآلي وحساب
+          النتيجة يمكن إضافتهما لاحقاً باستخدام
+          <span lang="en">JavaScript</span>.
+        </div>
+        <form>
+          <div class="quiz-question-card">
+            <h3>السؤال 1: ما الهدف الأساسي من استخدام قاعدة البيانات؟</h3>
+            <div class="answer-options">
+              <label><input type="radio" /> تنسيق صفحات الويب</label
+              ><label
+                ><input type="radio" /> تخزين البيانات وتنظيمها وإدارتها</label
+              ><label><input type="radio" /> تصميم الصور</label
+              ><label><input type="radio" /> تشغيل نظام التشغيل</label>
+            </div>
+          </div>
+
+          <div class="quiz-question-card">
+            <h3>
+              السؤال 2: ماذا يمثل المفتاح الأساسي
+              <span lang="en">Primary Key</span>؟
+            </h3>
+            <div class="answer-options">
+              <label><input type="radio" name="q2" /> قيمة تميّز كل سجل</label
+              ><label><input type="radio" name="q2" /> اسم قاعدة البيانات</label
+              ><label
+                ><input type="radio" name="q2" /> عموداً يسمح بالتكرار
+                دائماً</label
+              ><label
+                ><input type="radio" name="q2" /> نوعاً من أنواع
+                الاستعلامات</label
+              >
+            </div>
+          </div>
+
+          <div class="quiz-question-card">
+            <h3>
+              السؤال 3: أي أمر <span lang="en">SQL</span> يُستخدم لاسترجاع
+              البيانات؟
+            </h3>
+            <div class="answer-options">
+              <label
+                ><input type="radio" name="q3" />
+                <span lang="en">INSERT</span></label
+              ><label
+                ><input type="radio" name="q3" />
+                <span lang="en">UPDATE</span></label
+              ><label
+                ><input type="radio" name="q3" />
+                <span lang="en">SELECT</span></label
+              ><label
+                ><input type="radio" name="q3" />
+                <span lang="en">DELETE</span></label
+              >
+            </div>
+          </div>
+
+          <div class="quiz-question-card">
+            <h3>
+              السؤال 4: ما وظيفة الشرط <span lang="en">WHERE</span> في
+              <span lang="en">SQL</span>؟
+            </h3>
+            <div class="answer-options">
+              <label><input type="radio" name="q4" /> حذف الجدول</label
+              ><label
+                ><input type="radio" name="q4" /> تصفية السجلات وفق شرط</label
+              ><label><input type="radio" name="q4" /> إنشاء قاعدة بيانات</label
+              ><label><input type="radio" name="q4" /> تغيير اسم العمود</label>
+            </div>
+          </div>
+          <p class="quiz-note">
+            بعد الانتهاء، راجع إجاباتك مع محتوى الجانب النظري والعملي.
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <div class="footer-content">
+        <span>منصة تعليمية جامعية</span>
+      </div>
+    </footer>
+  </body>
+</html>

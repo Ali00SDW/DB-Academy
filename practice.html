@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DB Academy</title>
+    <link rel="stylesheet" href="practice.css" />
+    <link rel="stylesheet" href="fonts.css" />
+  </head>
+  <body>
+    <header>
+      <div class="site-container header-layout">
+        <a class="site-brand" href="main.html">
+          <img src="img/logo.png" alt="">
+          <strong>
+            <span lang="en">Database</span>
+            <em><span lang="en">Academy</span></em>
+          </strong>
+        </a>
+
+        <nav class="site-navigation">
+          <a class="navigation-link" href="main.html">الرئيسية</a>
+          <a class="navigation-link" href="theory.html">الجانب النظري</a>
+          <a class="navigation-link is-active" href="practice.html"
+            >الجانب العملي</a
+          >
+          <a class="navigation-link" href="quiz.html">الاختبارات</a>
+        </nav>
+
+        <form class="site-search">
+          <input type="search" placeholder="ابحث في الموقع..." />
+          <button type="submit">⌕</button>
+        </form>
+      </div>
+    </header>
+
+    <div>
+      <div class="page-banner">
+        <div class="site-container">
+          <div class="page-breadcrumb">
+            <a href="main.html">الرئيسية</a> / الجانب العملي
+          </div>
+          <span class="page-eyebrow">
+            ✦
+            <span lang="en">DATABASE ACADEMY</span>
+          </span>
+          <h1>الجانب العملي</h1>
+          <p>
+            طبّق مفاهيم قواعد البيانات من خلال أمثلة
+            <span lang="en">SQL</span>
+            متدرجة وجداول توضيحية وتمارين عملية.
+          </p>
+        </div>
+      </div>
+
+      <div class="site-container page-main-content">
+        <div class="content-section-heading">
+          <span></span>
+          <div>
+            <h2>مختبر <span lang="en">SQL</span> العملي</h2>
+            <p>شاهد المثال، افهم الاستعلام، ثم جرّب كتابة استعلام مشابه</p>
+          </div>
+          <span></span>
+        </div>
+        <div class="lesson-grid">
+          <article class="lesson-card">
+            <h2>1. إنشاء جدول الطلاب</h2>
+            <p>
+              نبدأ بإنشاء جدول لتخزين بيانات الطلاب، مع تحديد نوع كل عمود
+              والمفتاح الأساسي.
+            </p>
+            <pre
+              class="sql-code-example"
+            ><span class="sql-keyword"><span lang="en">CREATE TABLE</span></span> <span lang="en">students</span> (<br>  <span lang="en">id</span> <span class="sql-keyword"><span lang="en">INT PRIMARY KEY</span></span>,<br>  <span lang="en">name</span> <span class="sql-keyword"><span lang="en">VARCHAR</span></span>(100),<br>  <span lang="en">age</span> <span class="sql-keyword"><span lang="en">INT</span></span>,<br>  <span lang="en">city</span> <span class="sql-keyword"><span lang="en">VARCHAR</span></span>(50)<br>);</pre>
+          </article>
+          <article class="lesson-card">
+            <h2>2. إدخال بيانات</h2>
+            <p>
+              نستخدم <span lang="en">INSERT</span> لإضافة سجل جديد إلى الجدول.
+            </p>
+            <pre
+              class="sql-code-example"
+            ><span class="sql-keyword"><span lang="en">INSERT INTO</span></span> <span lang="en">students</span><br>(<span lang="en">id</span>, <span lang="en">name</span>, <span lang="en">age</span>, <span lang="en">city</span>)<br><span class="sql-keyword"><span lang="en">VALUES</span></span><br>(1, <span class="sql-string">'أحمد'</span>, 21, <span class="sql-string">'دمشق'</span>);</pre>
+          </article>
+          <article class="lesson-card">
+            <h2>3. استرجاع البيانات</h2>
+            <p>يعرض الاستعلام التالي الطلاب الذين تزيد أعمارهم عن 18 عاماً.</p>
+            <pre
+              class="sql-code-example"
+            ><span class="sql-keyword"><span lang="en">SELECT</span></span> *<br><span class="sql-keyword"><span lang="en">FROM</span></span> <span lang="en">students</span><br><span class="sql-keyword"><span lang="en">WHERE</span></span> <span lang="en">age &gt</span>; 18;</pre>
+            <div class="info-callout">
+              النجمة <b>*</b> تعني اختيار جميع الأعمدة. أما
+              <span lang="en">WHERE</span> فتحدد الشرط الذي يجب أن يحققه السجل.
+            </div>
+          </article>
+          <article class="lesson-card">
+            <h2>4. شكل البيانات</h2>
+            <p>مثال توضيحي على سجلات جدول الطلاب بعد إدخال بعض البيانات.</p>
+            <div class="students-table-wrapper">
+              <table class="students-data-table">
+                <thead>
+                  <tr>
+                    <th><span lang="en">id</span></th>
+                    <th><span lang="en">name</span></th>
+                    <th><span lang="en">age</span></th>
+                    <th><span lang="en">city</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>أحمد</td>
+                    <td>21</td>
+                    <td>دمشق</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>سارة</td>
+                    <td>19</td>
+                    <td>حلب</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>ليان</td>
+                    <td>17</td>
+                    <td>حمص</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <div class="footer-content">
+        <span>منصة تعليمية جامعية</span>
+      </div>
+    </footer>
+  </body>
+</html>
