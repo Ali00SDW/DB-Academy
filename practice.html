@@ -8,7 +8,7 @@
 </head>
 <body>
     <header>
-        <a class="logo" href="">
+        <a class="logo" href="index.html">
             <img src="img/logo.png">
             <span lang="en">Database Academy</span>
         </a>
@@ -16,7 +16,7 @@
         <nav class="navigation">
             <a href="index.html">الصفحة الرئيسية</a>
             <a href="theory.html">الجانب النظري</a>
-            <a href="practice.html">الجانب العملي</a>
+            <a class="active" href="practice.html">الجانب العملي</a>
         </nav>
     </header>
 
@@ -49,6 +49,26 @@
 
     SELECT * FORM Student;
                 </pre>
+                <h5>النتيجة:</h5>
+                <div class="table1">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Age</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Ahmad</td>
+                                <td>22</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
             </div>
             <div class="lessons">
                 <h4>2. النوذج العلائقي</h4>
@@ -66,6 +86,40 @@
         FOREIGN KEY (student-id) REFERENCES Students(id)
     );
                 </pre>
+                <h5>النتيجة:</h5>
+                <div class="table2">
+                    <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Ahmad</td>
+                        </tr>
+                    </tbody>
+                    </table>
+                    <table>
+                    <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Student_ID</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>SQL</td>
+                                <td>1</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
             </div>
             <div class="lessons">
                 <h4>3. استرجاع البيانات باستخدام SQL</h4>
@@ -75,6 +129,25 @@
     FORM Students
     WHERE age > 18;
                 </pre>
+                <h5>النتيجة:</h5>
+                <div class="table3">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Age</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Ahmad</td>
+                                <td>22</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
             <div class="lessons">
                 <h4>4. تصميم قواعد البيانات والتطبيع</h4>
@@ -91,7 +164,40 @@
     course VARCHAR(50),
     FOREIGN KEY (student_id) REFERENCES Students(id)
     );
-                </pre>            
+                </pre>
+                <h5>النتيجة:</h5>
+                <div class="table4">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Ahmad</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Student_ID</th>
+                                <th>Course</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>1</td>
+                                <td>SQL</td>
+                            </tr>
+                        </tbody>
+                    </table>  
+                </div>
             </div>
         </div>
     </div>

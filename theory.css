@@ -52,8 +52,8 @@ header {
     background: rgba(224, 233, 234, 0.5);
 }
 
-.navigation a:hover {
-    background: rgba(224, 233, 234, 0.5);
+.active.active {
+    background: rgb(18, 128, 144);
 }
 
 .page-title {
@@ -92,7 +92,7 @@ header {
 }
 
 .lessons {
-    width: 400px;
+    width: 500px;
     background: rgb(27, 193, 218, 0.5);
     border: 1px solid rgb(27, 193, 218);
     border-radius: 10px;

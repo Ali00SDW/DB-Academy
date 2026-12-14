@@ -48,6 +48,14 @@ header {
     transition: 0.2s ease-in-out;
 }
 
+.navigation a:hover {
+    background: rgba(224, 233, 234, 0.5);
+}
+
+.active.active {
+    background: rgb(18, 128, 144);
+}
+
 .page-title {
     display: flex;
     flex-direction: column;
@@ -91,12 +99,46 @@ header {
 }
 
 pre {
+    height: 200px;
     background: rgb(0, 10, 34);
     color: white;
     padding: 10px;
     border: 1.5px solid rgb(27, 193, 218);
     border-radius: 10px;
 }
+
+table {
+    width: 100%;
+    border: 1px solid ;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+th {
+    background: rgb(27, 193, 218, 0.5);
+    border: 1px solid black;
+    padding: 5px;
+}
+
+td {
+    background: rgb(27, 193, 218, 0.25);
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.table2 {
+    display: flex;
+    gap: 15px;
+}
+
+.table4 {
+    display: flex;
+    gap: 15px;
+}
+
 
 footer {
     height: 75px;

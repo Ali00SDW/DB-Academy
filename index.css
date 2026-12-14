@@ -56,6 +56,10 @@ header {
     background: rgba(224, 233, 234, 0.5);
 }
 
+.active.active {
+    background: rgb(18, 128, 144);
+}
+
 .site-title {
     display: flex;
     flex-direction: column;
